@@ -1,39 +1,54 @@
-# Hi 👋, I'm Haris
+# Haris Sayyad
 
-## 🚀 Driving Innovation in Agentic AI & High-Performance Systems
+**Software engineer building reliable AI systems and high-performance developer infrastructure.**
 
-As a passionate engineer, I specialize in designing and building robust, scalable, and secure AI-driven solutions. My work focuses on the cutting edge of **Agentic AI** and **High-Performance Systems (Rust)**, with a strong emphasis on engineering maturity, automated processes, and impactful problem-solving. I believe in crafting software that not only functions but excels in reliability, maintainability, and security.
+I work at the intersection of **agentic AI, Python, Rust, and data systems**—turning ambitious prototypes into software with clear interfaces, security boundaries, tests, and operational discipline.
 
-## ✨ My Engineering Philosophy
+[![GitHub](https://img.shields.io/badge/GitHub-tengen--0-181717?logo=github)](https://github.com/tengen-0) [![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/moh-haris-sayyad) [![Email](https://img.shields.io/badge/Email-contact-EA4335?logo=gmail)](mailto:work.harisss@gmail.com)
 
-I am committed to developing systems that prioritize **deep expertise**, treat **infrastructure as engineering**, and demonstrate seamless **system integration**. My approach involves leveraging modern tools and best practices to deliver production-ready solutions that stand up to rigorous demands, from secure data access to autonomous task execution.
+## What I build
 
-## 💡 Featured Projects & Technical Leadership
+- **Agentic systems:** multi-step workflows, tool use, evaluation, and human-review checkpoints.
+- **AI developer infrastructure:** code review, security guardrails, provider abstractions, and CI-friendly APIs.
+- **Rust services:** async backends, middleware, performance-sensitive data paths, and safe systems design.
+- **Data platforms:** columnar processing, nested data, vector search, and production-oriented interfaces.
 
-Here are some projects that highlight my technical capabilities and leadership in key areas:
+## Featured work
 
-### 🧠 Multi-Agent Collaborative System
+### [AI-Powered Code Reviewer](https://github.com/tengen-0/ai-code-reviewer)
 
-*   **Description**: A sophisticated framework orchestrating specialized AI agents (Planner, Coder, Reviewer, Tester) for autonomous task execution in complex software engineering. This project demonstrates advanced **agent orchestration**, **dynamic task management**, and **robust error handling**.
-*   **Impact**: Showcases ability to design and implement complex AI systems that mimic human collaboration, crucial for the next generation of AI-powered development.
-*   **Engineering Practices**: Features a comprehensive `ARCHITECTURE.md` for system design, `CONTRIBUTING.md` for collaborative development, and a Python CI pipeline with automated testing (requires manual setup due to permissions).
+A FastAPI service that produces structured, CI-friendly review findings from pull-request diffs. It combines deterministic checks for secrets and unsafe operations with an optional OpenAI-compatible provider. Includes a typed API contract, regression tests, provider isolation, and a documented failure mode for unavailable external providers.
 
-### 🦀 VectorDB Proxy: High-Performance Rust Middleware
+**Python · FastAPI · Pydantic · security automation · testing**
 
-*   **Description**: A high-performance, Rust-based middleware enhancing vector database security with **Role-Based Access Control (RBAC)** and **audit logging**. It acts as a secure proxy for databases like Pinecone, Weaviate, and pgvector.
-*   **Impact**: Addresses critical security and compliance needs in AI applications by preventing unauthorized data retrieval and providing transparent auditing. Demonstrates expertise in **systems programming (Rust)**, **network security**, and **performance optimization**.
-*   **Engineering Practices**: Includes detailed `ARCHITECTURE.md` for system design, `CONTRIBUTING.md` for open-source readiness, and a Rust CI pipeline with automated testing, linting, and formatting (requires manual setup due to permissions).
+### [Polars fork](https://github.com/tengen-0/polars/tree/feat-list-product)
 
-## 📊 My Developer Stats:
+Open-source contribution adding `.list.product()` across the Python and Rust expression layers of Polars. The change follows the existing list-aggregation architecture and keeps the API consistent across expression and series workflows.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=tengen-0" alt="tengen-0" /></a> </p>
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tengen-0&show_icons=true&locale=en&layout=compact" alt="tengen-0" /></p>
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tengen-0&show_icons=true&locale=en" alt="tengen-0" /></p>
+**Rust · Python · data systems · open source**
 
-## 🌐 Connect with me:
+### [OmniRoute](https://github.com/tengen-0/OmniRoute)
 
-*   **LinkedIn**: [linkedin.com/in/moh-haris-sayyad]
-*   **Email**: [work.harisss@gmail.com]
-## 🛠️ Languages and Tools:
+A selected upstream project I follow and contribute to in the AI tooling ecosystem. I keep this separate from original work so the profile distinguishes ownership from open-source participation.
 
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+## Engineering principles
+
+- Prefer small, composable interfaces over opaque “magic.”
+- Make security and failure handling part of the design, not a postscript.
+- Prove claims with tests, benchmarks, documentation, and reproducible commands.
+- Keep portfolio projects understandable to a reviewer who has five minutes.
+
+## Current focus
+
+Building practical AI infrastructure with a strong systems foundation: agent reliability, secure tool execution, Rust services, and data-intensive applications.
+
+## Selected technologies
+
+`Python` `Rust` `FastAPI` `Pydantic` `Tokio` `Axum` `Polars` `PostgreSQL` `Docker` `GitHub Actions` `LLM APIs`
+
+## Contact
+
+I’m interested in engineering roles and collaborations involving AI infrastructure, developer tools, backend systems, and data platforms.
+
+- LinkedIn: [moh-haris-sayyad](https://www.linkedin.com/in/moh-haris-sayyad)
+- Email: [work.harisss@gmail.com](mailto:work.harisss@gmail.com)
